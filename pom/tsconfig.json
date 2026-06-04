@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "ignoreDeprecations": "6.0",
+    "baseUrl": ".",
+    "types": ["node", "@playwright/test"]
+  },
+  "include": [
+    "test/**/*.ts",
+    "Pages/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
